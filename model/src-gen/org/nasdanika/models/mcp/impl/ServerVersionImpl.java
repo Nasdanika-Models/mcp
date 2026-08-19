@@ -11,8 +11,6 @@ import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
 
-import org.eclipse.emf.ecore.impl.EObjectImpl;
-
 import org.eclipse.emf.ecore.util.InternalEList;
 
 import org.nasdanika.models.mcp.McpPackage;
@@ -23,6 +21,8 @@ import org.nasdanika.models.mcp.ResourceTemplate;
 import org.nasdanika.models.mcp.Server;
 import org.nasdanika.models.mcp.ServerVersion;
 import org.nasdanika.models.mcp.Tool;
+
+import org.nasdanika.models.nxcore.impl.NamedElementImpl;
 
 /**
  * <!-- begin-user-doc -->
@@ -48,7 +48,7 @@ import org.nasdanika.models.mcp.Tool;
  *
  * @generated
  */
-public class ServerVersionImpl extends EObjectImpl implements ServerVersion {
+public class ServerVersionImpl extends NamedElementImpl implements ServerVersion {
 	/**
 	 * The default value of the '{@link #getVersion() <em>Version</em>}' attribute.
 	 * <!-- begin-user-doc -->
@@ -106,16 +106,6 @@ public class ServerVersionImpl extends EObjectImpl implements ServerVersion {
 	@Override
 	protected EClass eStaticClass() {
 		return McpPackage.Literals.SERVER_VERSION;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	protected int eStaticFeatureCount() {
-		return 0;
 	}
 
 	/**

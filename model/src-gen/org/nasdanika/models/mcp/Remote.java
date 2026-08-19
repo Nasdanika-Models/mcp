@@ -4,7 +4,7 @@ package org.nasdanika.models.mcp;
 
 import org.eclipse.emf.common.util.EList;
 
-import org.eclipse.emf.ecore.EObject;
+import org.nasdanika.models.nxcore.NamedElement;
 
 /**
  * <!-- begin-user-doc -->
@@ -25,10 +25,10 @@ import org.eclipse.emf.ecore.EObject;
  * </ul>
  *
  * @see org.nasdanika.models.mcp.McpPackage#getRemote()
- * @model superTypes="org.eclipse.emf.ecore.EJavaObject"
+ * @model
  * @generated
  */
-public interface Remote extends EObject {
+public interface Remote extends NamedElement {
 	/**
 	 * Returns the value of the '<em><b>Transport</b></em>' attribute.
 	 * The literals are from the enumeration {@link org.nasdanika.models.mcp.TransportType}.

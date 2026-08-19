@@ -11,14 +11,14 @@ import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
 
-import org.eclipse.emf.ecore.impl.EObjectImpl;
-
 import org.eclipse.emf.ecore.util.InternalEList;
 
 import org.nasdanika.models.mcp.McpPackage;
 import org.nasdanika.models.mcp.Remote;
 import org.nasdanika.models.mcp.TransportType;
 import org.nasdanika.models.mcp.Variable;
+
+import org.nasdanika.models.nxcore.impl.NamedElementImpl;
 
 /**
  * <!-- begin-user-doc -->
@@ -35,7 +35,7 @@ import org.nasdanika.models.mcp.Variable;
  *
  * @generated
  */
-public class RemoteImpl extends EObjectImpl implements Remote {
+public class RemoteImpl extends NamedElementImpl implements Remote {
 	/**
 	 * The default value of the '{@link #getTransport() <em>Transport</em>}' attribute.
 	 * <!-- begin-user-doc -->
@@ -73,16 +73,6 @@ public class RemoteImpl extends EObjectImpl implements Remote {
 	@Override
 	protected EClass eStaticClass() {
 		return McpPackage.Literals.REMOTE;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	protected int eStaticFeatureCount() {
-		return 0;
 	}
 
 	/**

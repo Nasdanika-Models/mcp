@@ -4,7 +4,7 @@ package org.nasdanika.models.mcp;
 
 import org.eclipse.emf.common.util.EList;
 
-import org.eclipse.emf.ecore.EObject;
+import org.nasdanika.models.nxcore.NamedElement;
 
 /**
  * <!-- begin-user-doc -->
@@ -23,10 +23,10 @@ import org.eclipse.emf.ecore.EObject;
  * </ul>
  *
  * @see org.nasdanika.models.mcp.McpPackage#getHost()
- * @model superTypes="org.eclipse.emf.ecore.EJavaObject"
+ * @model
  * @generated
  */
-public interface Host extends EObject {
+public interface Host extends NamedElement {
 	/**
 	 * Returns the value of the '<em><b>Clients</b></em>' containment reference list.
 	 * The list contents are of type {@link org.nasdanika.models.mcp.Client}.

@@ -4,7 +4,11 @@ package org.nasdanika.models.mcp;
 
 import org.eclipse.emf.common.util.EList;
 
-import org.eclipse.emf.ecore.EObject;
+import org.nasdanika.models.lifecycle.Staged;
+
+import org.nasdanika.models.nxcore.NamedElement;
+
+import org.nasdanika.models.role.Undergoer;
 
 /**
  * <!-- begin-user-doc -->
@@ -20,15 +24,14 @@ import org.eclipse.emf.ecore.EObject;
  * </p>
  * <ul>
  *   <li>{@link org.nasdanika.models.mcp.Catalog#getServers <em>Servers</em>}</li>
- *   <li>{@link org.nasdanika.models.mcp.Catalog#getRoles <em>Roles</em>}</li>
  *   <li>{@link org.nasdanika.models.mcp.Catalog#getIncludes <em>Includes</em>}</li>
  * </ul>
  *
  * @see org.nasdanika.models.mcp.McpPackage#getCatalog()
- * @model superTypes="org.eclipse.emf.ecore.EJavaObject"
+ * @model
  * @generated
  */
-public interface Catalog extends EObject {
+public interface Catalog extends NamedElement, Staged, Undergoer {
 	/**
 	 * Returns the value of the '<em><b>Servers</b></em>' containment reference list.
 	 * The list contents are of type {@link org.nasdanika.models.mcp.Server}.
@@ -42,18 +45,6 @@ public interface Catalog extends EObject {
 	 * @generated
 	 */
 	EList<Server> getServers();
-
-	/**
-	 * Returns the value of the '<em><b>Roles</b></em>' containment reference list.
-	 * The list contents are of type {@link java.lang.Object}.
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @return the value of the '<em>Roles</em>' containment reference list.
-	 * @see org.nasdanika.models.mcp.McpPackage#getCatalog_Roles()
-	 * @model type="org.eclipse.emf.ecore.EJavaObject" containment="true"
-	 * @generated
-	 */
-	EList<Object> getRoles();
 
 	/**
 	 * Returns the value of the '<em><b>Includes</b></em>' reference list.

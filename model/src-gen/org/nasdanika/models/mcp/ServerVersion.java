@@ -4,7 +4,7 @@ package org.nasdanika.models.mcp;
 
 import org.eclipse.emf.common.util.EList;
 
-import org.eclipse.emf.ecore.EObject;
+import org.nasdanika.models.nxcore.NamedElement;
 
 /**
  * <!-- begin-user-doc -->
@@ -34,10 +34,10 @@ import org.eclipse.emf.ecore.EObject;
  * </ul>
  *
  * @see org.nasdanika.models.mcp.McpPackage#getServerVersion()
- * @model superTypes="org.eclipse.emf.ecore.EJavaObject"
+ * @model
  * @generated
  */
-public interface ServerVersion extends EObject {
+public interface ServerVersion extends NamedElement {
 	/**
 	 * Returns the value of the '<em><b>Server</b></em>' container reference.
 	 * It is bidirectional and its opposite is '{@link org.nasdanika.models.mcp.Server#getVersions <em>Versions</em>}'.

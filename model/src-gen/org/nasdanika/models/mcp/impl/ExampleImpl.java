@@ -4,10 +4,10 @@ package org.nasdanika.models.mcp.impl;
 
 import org.eclipse.emf.ecore.EClass;
 
-import org.eclipse.emf.ecore.impl.EObjectImpl;
-
 import org.nasdanika.models.mcp.Example;
 import org.nasdanika.models.mcp.McpPackage;
+
+import org.nasdanika.models.nxcore.impl.NamedElementImpl;
 
 /**
  * <!-- begin-user-doc -->
@@ -23,7 +23,7 @@ import org.nasdanika.models.mcp.McpPackage;
  *
  * @generated
  */
-public class ExampleImpl extends EObjectImpl implements Example {
+public class ExampleImpl extends NamedElementImpl implements Example {
 	/**
 	 * The default value of the '{@link #getInput() <em>Input</em>}' attribute.
 	 * <!-- begin-user-doc -->
@@ -61,16 +61,6 @@ public class ExampleImpl extends EObjectImpl implements Example {
 	@Override
 	protected EClass eStaticClass() {
 		return McpPackage.Literals.EXAMPLE;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	protected int eStaticFeatureCount() {
-		return 0;
 	}
 
 	/**

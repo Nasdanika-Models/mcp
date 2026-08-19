@@ -11,13 +11,13 @@ import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
 
-import org.eclipse.emf.ecore.impl.EObjectImpl;
-
 import org.nasdanika.models.mcp.Client;
 import org.nasdanika.models.mcp.Host;
 import org.nasdanika.models.mcp.McpPackage;
 import org.nasdanika.models.mcp.ServerVersion;
 import org.nasdanika.models.mcp.TransportType;
+
+import org.nasdanika.models.nxcore.impl.NamedElementImpl;
 
 /**
  * <!-- begin-user-doc -->
@@ -38,7 +38,7 @@ import org.nasdanika.models.mcp.TransportType;
  *
  * @generated
  */
-public class ClientImpl extends EObjectImpl implements Client {
+public class ClientImpl extends NamedElementImpl implements Client {
 	/**
 	 * The default value of the '{@link #isRoots() <em>Roots</em>}' attribute.
 	 * <!-- begin-user-doc -->
@@ -96,16 +96,6 @@ public class ClientImpl extends EObjectImpl implements Client {
 	@Override
 	protected EClass eStaticClass() {
 		return McpPackage.Literals.CLIENT;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	protected int eStaticFeatureCount() {
-		return 0;
 	}
 
 	/**

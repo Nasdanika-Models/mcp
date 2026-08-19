@@ -11,14 +11,14 @@ import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
 
-import org.eclipse.emf.ecore.impl.EObjectImpl;
-
 import org.eclipse.emf.ecore.util.InternalEList;
 
 import org.nasdanika.models.mcp.Binding;
 import org.nasdanika.models.mcp.Capability;
 import org.nasdanika.models.mcp.Example;
 import org.nasdanika.models.mcp.McpPackage;
+
+import org.nasdanika.models.nxcore.impl.NamedElementImpl;
 
 /**
  * <!-- begin-user-doc -->
@@ -34,7 +34,7 @@ import org.nasdanika.models.mcp.McpPackage;
  *
  * @generated
  */
-public abstract class CapabilityImpl extends EObjectImpl implements Capability {
+public abstract class CapabilityImpl extends NamedElementImpl implements Capability {
 	/**
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -52,16 +52,6 @@ public abstract class CapabilityImpl extends EObjectImpl implements Capability {
 	@Override
 	protected EClass eStaticClass() {
 		return McpPackage.Literals.CAPABILITY;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	protected int eStaticFeatureCount() {
-		return 0;
 	}
 
 	/**

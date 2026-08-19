@@ -11,6 +11,10 @@ import org.eclipse.emf.ecore.EcorePackage;
 
 import org.eclipse.emf.ecore.impl.EPackageImpl;
 
+import org.nasdanika.models.iam.IamPackage;
+
+import org.nasdanika.models.lifecycle.LifecyclePackage;
+
 import org.nasdanika.models.mcp.Binding;
 import org.nasdanika.models.mcp.Capability;
 import org.nasdanika.models.mcp.CapabilityBinding;
@@ -34,6 +38,12 @@ import org.nasdanika.models.mcp.ServerVersion;
 import org.nasdanika.models.mcp.Tool;
 import org.nasdanika.models.mcp.TransportType;
 import org.nasdanika.models.mcp.Variable;
+
+import org.nasdanika.models.nxcore.NxcorePackage;
+
+import org.nasdanika.models.role.RolePackage;
+
+import org.nasdanika.models.seal.SealPackage;
 
 /**
  * <!-- begin-user-doc -->
@@ -243,6 +253,11 @@ public class McpPackageImpl extends EPackageImpl implements McpPackage {
 		isInited = true;
 
 		// Initialize simple dependencies
+		NxcorePackage.eINSTANCE.eClass();
+		LifecyclePackage.eINSTANCE.eClass();
+		RolePackage.eINSTANCE.eClass();
+		IamPackage.eINSTANCE.eClass();
+		SealPackage.eINSTANCE.eClass();
 		EcorePackage.eINSTANCE.eClass();
 
 		// Create package meta-data objects
@@ -285,18 +300,8 @@ public class McpPackageImpl extends EPackageImpl implements McpPackage {
 	 * @generated
 	 */
 	@Override
-	public EReference getCatalog_Roles() {
-		return (EReference)catalogEClass.getEStructuralFeatures().get(1);
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
 	public EReference getCatalog_Includes() {
-		return (EReference)catalogEClass.getEStructuralFeatures().get(2);
+		return (EReference)catalogEClass.getEStructuralFeatures().get(1);
 	}
 
 	/**
@@ -1190,7 +1195,6 @@ public class McpPackageImpl extends EPackageImpl implements McpPackage {
 		// Create classes and their features
 		catalogEClass = createEClass(CATALOG);
 		createEReference(catalogEClass, CATALOG__SERVERS);
-		createEReference(catalogEClass, CATALOG__ROLES);
 		createEReference(catalogEClass, CATALOG__INCLUDES);
 
 		serverEClass = createEClass(SERVER);
@@ -1326,6 +1330,9 @@ public class McpPackageImpl extends EPackageImpl implements McpPackage {
 		setNsURI(eNS_URI);
 
 		// Obtain other dependent packages
+		NxcorePackage theNxcorePackage = (NxcorePackage)EPackage.Registry.INSTANCE.getEPackage(NxcorePackage.eNS_URI);
+		LifecyclePackage theLifecyclePackage = (LifecyclePackage)EPackage.Registry.INSTANCE.getEPackage(LifecyclePackage.eNS_URI);
+		RolePackage theRolePackage = (RolePackage)EPackage.Registry.INSTANCE.getEPackage(RolePackage.eNS_URI);
 		EcorePackage theEcorePackage = (EcorePackage)EPackage.Registry.INSTANCE.getEPackage(EcorePackage.eNS_URI);
 
 		// Create type parameters
@@ -1333,21 +1340,23 @@ public class McpPackageImpl extends EPackageImpl implements McpPackage {
 		// Set bounds for type parameters
 
 		// Add supertypes to classes
-		catalogEClass.getESuperTypes().add(ecorePackage.getEObject());
-		serverEClass.getESuperTypes().add(ecorePackage.getEObject());
-		serverVersionEClass.getESuperTypes().add(ecorePackage.getEObject());
-		packageEClass.getESuperTypes().add(ecorePackage.getEObject());
-		remoteEClass.getESuperTypes().add(ecorePackage.getEObject());
-		variableEClass.getESuperTypes().add(ecorePackage.getEObject());
-		capabilityEClass.getESuperTypes().add(ecorePackage.getEObject());
-		exampleEClass.getESuperTypes().add(ecorePackage.getEObject());
+		catalogEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
+		catalogEClass.getESuperTypes().add(theLifecyclePackage.getStaged());
+		catalogEClass.getESuperTypes().add(theRolePackage.getUndergoer());
+		serverEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
+		serverVersionEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
+		packageEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
+		remoteEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
+		variableEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
+		capabilityEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
+		exampleEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
 		toolEClass.getESuperTypes().add(this.getCapability());
 		resourceEClass.getESuperTypes().add(this.getCapability());
 		resourceTemplateEClass.getESuperTypes().add(this.getCapability());
 		promptEClass.getESuperTypes().add(this.getCapability());
-		promptArgumentEClass.getESuperTypes().add(ecorePackage.getEObject());
-		hostEClass.getESuperTypes().add(ecorePackage.getEObject());
-		clientEClass.getESuperTypes().add(ecorePackage.getEObject());
+		promptArgumentEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
+		hostEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
+		clientEClass.getESuperTypes().add(theNxcorePackage.getNamedElement());
 		javaBindingEClass.getESuperTypes().add(this.getBinding());
 		scriptBindingEClass.getESuperTypes().add(this.getBinding());
 		capabilityBindingEClass.getESuperTypes().add(this.getBinding());
@@ -1356,7 +1365,6 @@ public class McpPackageImpl extends EPackageImpl implements McpPackage {
 		// Initialize classes, features, and operations; add parameters
 		initEClass(catalogEClass, Catalog.class, "Catalog", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
 		initEReference(getCatalog_Servers(), this.getServer(), this.getServer_Catalog(), "servers", null, 0, -1, Catalog.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
-		initEReference(getCatalog_Roles(), ecorePackage.getEJavaObject(), null, "roles", null, 0, -1, Catalog.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, IS_COMPOSITE, !IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 		initEReference(getCatalog_Includes(), this.getCatalog(), null, "includes", null, 0, -1, Catalog.class, !IS_TRANSIENT, !IS_VOLATILE, IS_CHANGEABLE, !IS_COMPOSITE, IS_RESOLVE_PROXIES, !IS_UNSETTABLE, IS_UNIQUE, !IS_DERIVED, IS_ORDERED);
 
 		initEClass(serverEClass, Server.class, "Server", !IS_ABSTRACT, !IS_INTERFACE, IS_GENERATED_INSTANCE_CLASS);
@@ -1559,7 +1567,7 @@ public class McpPackageImpl extends EPackageImpl implements McpPackage {
 		  (exampleEClass,
 		   source,
 		   new String[] {
-			   "documentation", " Usage example \ufffd fuel for education, documentation and evals."
+			   "documentation", " Usage example - fuel for education, documentation and evals."
 		   });
 		addAnnotation
 		  (getExample_Input(),

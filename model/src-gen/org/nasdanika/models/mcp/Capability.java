@@ -4,7 +4,7 @@ package org.nasdanika.models.mcp;
 
 import org.eclipse.emf.common.util.EList;
 
-import org.eclipse.emf.ecore.EObject;
+import org.nasdanika.models.nxcore.NamedElement;
 
 /**
  * <!-- begin-user-doc -->
@@ -24,10 +24,10 @@ import org.eclipse.emf.ecore.EObject;
  * </ul>
  *
  * @see org.nasdanika.models.mcp.McpPackage#getCapability()
- * @model abstract="true" superTypes="org.eclipse.emf.ecore.EJavaObject"
+ * @model abstract="true"
  * @generated
  */
-public interface Capability extends EObject {
+public interface Capability extends NamedElement {
 	/**
 	 * Returns the value of the '<em><b>Binding</b></em>' containment reference.
 	 * <!-- begin-user-doc -->

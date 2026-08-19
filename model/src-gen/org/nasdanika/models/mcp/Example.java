@@ -2,7 +2,7 @@
  */
 package org.nasdanika.models.mcp;
 
-import org.eclipse.emf.ecore.EObject;
+import org.nasdanika.models.nxcore.NamedElement;
 
 /**
  * <!-- begin-user-doc -->
@@ -10,7 +10,7 @@ import org.eclipse.emf.ecore.EObject;
  * <!-- end-user-doc -->
  *
  * <!-- begin-model-doc -->
- *  Usage example � fuel for education, documentation and evals.
+ *  Usage example - fuel for education, documentation and evals.
  * <!-- end-model-doc -->
  *
  * <p>
@@ -22,10 +22,10 @@ import org.eclipse.emf.ecore.EObject;
  * </ul>
  *
  * @see org.nasdanika.models.mcp.McpPackage#getExample()
- * @model superTypes="org.eclipse.emf.ecore.EJavaObject"
+ * @model
  * @generated
  */
-public interface Example extends EObject {
+public interface Example extends NamedElement {
 	/**
 	 * Returns the value of the '<em><b>Input</b></em>' attribute.
 	 * <!-- begin-user-doc -->

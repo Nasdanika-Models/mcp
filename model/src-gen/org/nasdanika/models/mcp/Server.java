@@ -4,7 +4,7 @@ package org.nasdanika.models.mcp;
 
 import org.eclipse.emf.common.util.EList;
 
-import org.eclipse.emf.ecore.EObject;
+import org.nasdanika.models.nxcore.NamedElement;
 
 /**
  * <!-- begin-user-doc -->
@@ -26,10 +26,10 @@ import org.eclipse.emf.ecore.EObject;
  * </ul>
  *
  * @see org.nasdanika.models.mcp.McpPackage#getServer()
- * @model superTypes="org.eclipse.emf.ecore.EJavaObject"
+ * @model
  * @generated
  */
-public interface Server extends EObject {
+public interface Server extends NamedElement {
 	/**
 	 * Returns the value of the '<em><b>Catalog</b></em>' container reference.
 	 * It is bidirectional and its opposite is '{@link org.nasdanika.models.mcp.Catalog#getServers <em>Servers</em>}'.

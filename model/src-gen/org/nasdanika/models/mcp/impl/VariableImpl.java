@@ -4,10 +4,10 @@ package org.nasdanika.models.mcp.impl;
 
 import org.eclipse.emf.ecore.EClass;
 
-import org.eclipse.emf.ecore.impl.EObjectImpl;
-
 import org.nasdanika.models.mcp.McpPackage;
 import org.nasdanika.models.mcp.Variable;
+
+import org.nasdanika.models.nxcore.impl.NamedElementImpl;
 
 /**
  * <!-- begin-user-doc -->
@@ -24,7 +24,7 @@ import org.nasdanika.models.mcp.Variable;
  *
  * @generated
  */
-public class VariableImpl extends EObjectImpl implements Variable {
+public class VariableImpl extends NamedElementImpl implements Variable {
 	/**
 	 * The default value of the '{@link #getValue() <em>Value</em>}' attribute.
 	 * <!-- begin-user-doc -->
@@ -72,16 +72,6 @@ public class VariableImpl extends EObjectImpl implements Variable {
 	@Override
 	protected EClass eStaticClass() {
 		return McpPackage.Literals.VARIABLE;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	protected int eStaticFeatureCount() {
-		return 0;
 	}
 
 	/**

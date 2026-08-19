@@ -11,13 +11,13 @@ import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.emf.ecore.InternalEObject;
 
-import org.eclipse.emf.ecore.impl.EObjectImpl;
-
 import org.eclipse.emf.ecore.util.InternalEList;
 
 import org.nasdanika.models.mcp.McpPackage;
 import org.nasdanika.models.mcp.TransportType;
 import org.nasdanika.models.mcp.Variable;
+
+import org.nasdanika.models.nxcore.impl.NamedElementImpl;
 
 /**
  * <!-- begin-user-doc -->
@@ -37,7 +37,7 @@ import org.nasdanika.models.mcp.Variable;
  *
  * @generated
  */
-public class PackageImpl extends EObjectImpl implements org.nasdanika.models.mcp.Package {
+public class PackageImpl extends NamedElementImpl implements org.nasdanika.models.mcp.Package {
 	/**
 	 * The default value of the '{@link #getRegistryType() <em>Registry Type</em>}' attribute.
 	 * <!-- begin-user-doc -->
@@ -95,16 +95,6 @@ public class PackageImpl extends EObjectImpl implements org.nasdanika.models.mcp
 	@Override
 	protected EClass eStaticClass() {
 		return McpPackage.Literals.PACKAGE;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	protected int eStaticFeatureCount() {
-		return 0;
 	}
 
 	/**

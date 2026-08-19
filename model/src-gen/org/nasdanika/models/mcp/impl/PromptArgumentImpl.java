@@ -4,10 +4,10 @@ package org.nasdanika.models.mcp.impl;
 
 import org.eclipse.emf.ecore.EClass;
 
-import org.eclipse.emf.ecore.impl.EObjectImpl;
-
 import org.nasdanika.models.mcp.McpPackage;
 import org.nasdanika.models.mcp.PromptArgument;
+
+import org.nasdanika.models.nxcore.impl.NamedElementImpl;
 
 /**
  * <!-- begin-user-doc -->
@@ -22,7 +22,7 @@ import org.nasdanika.models.mcp.PromptArgument;
  *
  * @generated
  */
-public class PromptArgumentImpl extends EObjectImpl implements PromptArgument {
+public class PromptArgumentImpl extends NamedElementImpl implements PromptArgument {
 	/**
 	 * The default value of the '{@link #isRequired() <em>Required</em>}' attribute.
 	 * <!-- begin-user-doc -->
@@ -50,16 +50,6 @@ public class PromptArgumentImpl extends EObjectImpl implements PromptArgument {
 	@Override
 	protected EClass eStaticClass() {
 		return McpPackage.Literals.PROMPT_ARGUMENT;
-	}
-
-	/**
-	 * <!-- begin-user-doc -->
-	 * <!-- end-user-doc -->
-	 * @generated
-	 */
-	@Override
-	protected int eStaticFeatureCount() {
-		return 0;
 	}
 
 	/**
